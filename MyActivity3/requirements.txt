@@ -1,0 +1,5 @@
+streamlit==1.28.2
+streamlit-webrtc==0.47.6
+opencv-python-headless
+ultralytics
+av
